@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Xpenzo — Log in</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-container card">
+        <div class="auth-header">
+            <img src="./xpenzo.jpg" alt="Xpenzo logo" class="auth-logo">
+            <h2>Welcome back to Xpenzo</h2>
+            <p class="muted">Log in to continue splitting bills</p>
+        </div>
+
+    <form class="auth-form" action="php/login.php" method="POST">
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" placeholder="you@example.com" required>
+        </div>
+    
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password" name="password" placeholder="••••••••" required>
+        </div>
+    
+        <button type="submit" class="btn btn-primary full">Log in</button>
+    </form>
+
+    
+
+        <div class="auth-footer">
+            <p class="muted">Don’t have an account? <a href="../signup.html">Sign up</a></p>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Xpenzo — Split bills easily</title>
+
+    <!-- Google font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- main css -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- small meta -->
+    <meta name="description"
+        content="Xpenzo — Split bills with friends. Track expenses, settle up and never forget who paid.">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <img src="./xpenzo.jpg" alt="Xpenzo logo" class="logo">
+                <div class="brand-text">
+                    <div class="brand-name">Xpenzo</div>
+                    <div class="brand-tag">Know Where Your Money Goes</div>
+                </div>
+            </div>
+
+            <nav class="nav">
+                <a href="login.html" class="nav-link">Log in</a>
+                <a href="signup.html" class="btn btn-outline">Sign up</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+
+                <!-- LEFT SIDE TEXT -->
+                <div class="hero-left">
+                    <h1>
+                        Less stress when sharing expenses
+                        <span id="highlightText" class="highlight green">on trips.</span>
+                    </h1>
+                    <p class="lead">
+                        Keep track of your shared expenses and balances with housemates, trips, groups, friends, and
+                        family.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="signup.html" class="btn btn-primary">Sign up</a>
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE IMAGE SLIDESHOW -->
+                <div class="hero-right">
+                    <img id="heroImage" src="./assets/img/2.png" alt="hero graphic" class="hero-graphic">
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="features" class="features container">
+            <h2 class="section-title">Why Xpenzo?</h2>
+            <div class="features-grid">
+                <div class="feature card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Groups & Friends</h3>
+                    <p class="muted">Create groups for trips, roommates or events and add members quickly.</p>
+                </div>
+                <div class="feature card">
+                    <div class="feature-icon">💸</div>
+                    <h3>Track expenses</h3>
+                    <p class="muted">Add expenses with payer, split equally or custom shares (coming soon).</p>
+                </div>
+                <div class="feature card">
+                    <div class="feature-icon">⚖️</div>
+                    <h3>Settle up</h3>
+                    <p class="muted">See who owes who and settle instantly.</p>
+                </div>
+                <div class="feature card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile friendly</h3>
+                    <p class="muted">Responsive UI — works smoothly on phones and desktops.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta container">
+            <div class="cta-inner card">
+                <div>
+                    <h3>Ready to stop splitting headaches?</h3>
+                    <p class="muted">Sign up now and start your first group in seconds.</p>
+                </div>
+                <div>
+                    <a href="signup.html" class="btn btn-primary">Create free account</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ====== Footer Section ====== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <!-- Left Links -->
+            <div class="footer-links">
+                <div>
+                    <h4>Xpenzo</h4>
+                    <a href="#">About</a>
+                    <a href="#">Press</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Careers</a>
+                    <a href="#">API</a>
+                </div>
+
+                <div>
+                    <h4>Account</h4>
+                    <a href="#">Login</a>
+                    <a href="#">Sign Up</a>
+                    <a href="#">Wishlist</a>
+                    <a href="#">Orders</a>
+                    <a href="#">Settings</a>
+                </div>
+
+                <div>
+                    <h4>More</h4>
+                    <a href="#">Contact Us</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <div class="social-icons">
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right App Buttons -->
+            <div class="footer-apps">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                    alt="Google Play">
+                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                    alt="App Store">
+                <p>Made with 💜 in Surat, India</p>
+            </div>
+
+            <div class="footer-mountains">
+                <div class="triangle t1"></div>
+                <div class="triangle t2"></div>
+                <div class="triangle t3"></div>
+                <div class="triangle t4"></div>
+                <div class="triangle t5"></div>
+                <div class="triangle t6"></div>
+                
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- optional minimal script for CTA behaviours -->
+    <script>
+        // Basic smooth scroll for "See features"
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                const id = a.getAttribute('href').slice(1);
+                const el = document.getElementById(id);
+                if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+    </script>
+    <script src="./assets/js/app.js"></script>
+</body>
+
+
+
+</html>
